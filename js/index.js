@@ -12,12 +12,14 @@ let cliques = 0;
 
 function gerarfrases(){
    let indice = Math.floor(Math.random() * frases.lenght);
-
-   let fraseEscolhida = frase(indice);
+  
+   let fraseEscolhida = frases[indice]; 
 
    cliques = cliques + 1;
 
    document.getElementById("frase").innerText = fraseEscolhida;
 
    document.getElementById("contador").innerText = "Frases Geradas: " + cliques;
+
+   
 }
